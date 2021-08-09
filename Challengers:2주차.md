@@ -3,7 +3,7 @@
 ### 수행 기간: 8/12/2021 ~ 8/15/2021
 
 ### 내용:
-> **목차** <br/>
+> **목차(수정 예정)** <br/>
 > 1. [우선 github에서 자신의 github 아이디로 로그인합니다.](https://github.com/lablup/contribution-academy-2021/wiki/2%EC%A3%BC%EC%B0%A8#1-%EC%9A%B0%EC%84%A0-github%EC%97%90%EC%84%9C-%EC%9E%90%EC%8B%A0%EC%9D%98-github-%EC%95%84%EC%9D%B4%EB%94%94%EB%A1%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8%ED%95%A9%EB%8B%88%EB%8B%A4)  
 > 2. [https://github.com/lablup/backend.ai/ 를 방문합니다.](https://github.com/lablup/contribution-academy-2021/wiki/2%EC%A3%BC%EC%B0%A8#2-httpsgithubcomlablupbackendai-%EB%A5%BC-%EB%B0%A9%EB%AC%B8%ED%95%A9%EB%8B%88%EB%8B%A4)  
 > 3. [오른쪽 위의 Fork 버튼을 눌러서 내 계정으로 Fork 합니다.](https://github.com/lablup/contribution-academy-2021/wiki/2%EC%A3%BC%EC%B0%A8#3-%EC%98%A4%EB%A5%B8%EC%AA%BD-%EC%9C%84%EC%9D%98-fork-%EB%B2%84%ED%8A%BC%EC%9D%84-%EB%88%8C%EB%9F%AC%EC%84%9C-%EB%82%B4-%EA%B3%84%EC%A0%95%EC%9C%BC%EB%A1%9C-fork-%ED%95%A9%EB%8B%88%EB%8B%A4)  
