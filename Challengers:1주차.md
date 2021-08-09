@@ -121,8 +121,7 @@
            이 때, 각 항목에 필요한 내용을 채웁니다.    
            (참고: 이번 PR에서 스크린샷은 필수 아님!)   
            ![git-pull-request-2](https://i.ibb.co/jfkdb7D/git-pull-request-2.png)   
-        3. Reviewer에 멘토(`lizable`) 추가   
-        4. Discussions에 알리기   
+        3. Discussions에 알리기   
            ![git-discussion-1](https://i.ibb.co/BKY8pww/git-discussion-1.png)   
            ![git-discussion-2](https://i.ibb.co/KsFxM3P/git-discussion-2.png)   
 
