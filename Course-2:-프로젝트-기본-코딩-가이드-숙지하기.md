@@ -59,6 +59,6 @@ Q2. Backend.AI project에 Write할 수 있는 권한이 있는 John과 권한이
     이 때, Jane 이 구현한 기능이 main branch에 적용되기 위한 단계는 John 이 기능을 main branch에   
     merge 할 때와 어떤 다른 점이 있고, 그 이유는 무엇인지 두 문장 이내로 간단하게 적어주세요.   
 
-    🎯 Hint: CONTRIBUTING 파일을 살펴보면 단서를 찾을 수 있습니다.   
+> 🎯 Hint: CONTRIBUTING 파일을 살펴보면 단서를 찾을 수 있습니다.   
 
 답안 작성이 완료되면 해당 discussion에 멘토(`@lizable`)를 멘션 걸어주세요!
