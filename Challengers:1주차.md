@@ -167,5 +167,5 @@
 
 ### 포함 코스:
 
-* 코스 1. Backend.AI 사용해보기
-* 코스 2. 프로젝트 기본 코딩 가이드 숙지하기
+* [코스 1. Backend.AI 사용해보기](https://github.com/lablup/contribution-academy-2021/wiki/Course-1:-Backend.AI-%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0)
+* [코스 2. 프로젝트 기본 코딩 가이드 숙지하기](https://github.com/lablup/contribution-academy-2021/wiki/Course-2:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%B3%B8-%EC%BD%94%EB%94%A9-%EA%B0%80%EC%9D%B4%EB%93%9C-%EC%88%99%EC%A7%80%ED%95%98%EA%B8%B0)
