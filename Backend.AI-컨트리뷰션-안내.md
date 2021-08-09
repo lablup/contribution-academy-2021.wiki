@@ -34,7 +34,7 @@
    * 환경설정 및 Git/GitHub 을 통한 피드백 및 PR 규칙 익히기
    * 코스 1. Backend.AI 사용해보기
    * 코스 2. 프로젝트 기본 코딩 가이드 숙지하기
-* 2주차 (🔗 링크)
+* 2주차 (🔗 [링크](https://github.com/lablup/contribution-academy-2021/wiki/2%EC%A3%BC%EC%B0%A8))
    * 프로젝트 한국어화 기여 연습을 통한 첫 PR 해보기
 * 3주차 (🔗 링크)
    * 프로젝트 내부구조 학습 및 멘티 별 개인 주제 확정
