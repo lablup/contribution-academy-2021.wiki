@@ -12,6 +12,7 @@
 
 1. GitHub Discussions   
 프로젝트와 관련된 내용을 적어주세요. 개발 환경 구성중 오류가 발생했거나, 구조에 대한 이해 등의 문제를 질문해주시면 됩니다.
+질문 템플릿은 [`README.md`](https://github.com/lablup/contribution-academy-2021/blob/main/README.md)를 확인해주세요!
 
 2. Slack
 프로젝트 외 모든 내용을 적어주세요. 예를 들어, 운영에 대한 질문 등을 해주시면 됩니다.   
