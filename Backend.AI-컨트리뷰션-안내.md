@@ -30,11 +30,11 @@
 🚨 주의: 챌린져스 미션을 모두 수행해주셔야 마스터스에서도 활동하실 수 있습니다. 끝까지 포기하지 마시고 힘내주세요 💪!     
   
 #### 챌린저스 일정 (8/7 ~ 8/31)
-* 1주차 (🔗 [링크](https://github.com/lablup/contribution-academy-2021/wiki/1%EC%A3%BC%EC%B0%A8))
+* 1주차 (🔗 [링크](https://github.com/lablup/contribution-academy-2021/wiki/Challengers:1%EC%A3%BC%EC%B0%A8))
    * 환경설정 및 Git/GitHub 을 통한 피드백 및 PR 규칙 익히기
    * 코스 1. Backend.AI 사용해보기
    * 코스 2. 프로젝트 기본 코딩 가이드 숙지하기
-* 2주차 (🔗 [링크](https://github.com/lablup/contribution-academy-2021/wiki/2%EC%A3%BC%EC%B0%A8))
+* 2주차 (🔗 [링크](https://github.com/lablup/contribution-academy-2021/wiki/Challengers:2%EC%A3%BC%EC%B0%A8))
    * 프로젝트 한국어화 기여 연습을 통한 첫 PR 해보기
 * 3주차 (🔗 링크)
    * 프로젝트 내부구조 학습 및 멘티 별 개인 주제 확정
