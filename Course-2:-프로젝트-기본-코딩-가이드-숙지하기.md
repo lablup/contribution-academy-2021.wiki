@@ -5,10 +5,10 @@ Backend.AI 개발 전반에 걸친 기본 코딩 가이드 및 협업 도구, �
 
 ### 내용 :   
 > **목차**
-> 1. CONTRIBUTING 문서 읽어보기
-> 2. 각 저장소(컴포넌트) 별 협업 관련 문서(라이선스 파일 포함) 읽어보기
-> 3. 각 저장소 별 Branch 관리 살펴보기
-> 4. 퀴즈 제출
+> 1. [CONTRIBUTING 문서 읽어보기](https://github.com/lablup/contribution-academy-2021/wiki/Course-2:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%B3%B8-%EC%BD%94%EB%94%A9-%EA%B0%80%EC%9D%B4%EB%93%9C-%EC%88%99%EC%A7%80%ED%95%98%EA%B8%B0#2-%EA%B0%81-%EC%A0%80%EC%9E%A5%EC%86%8C%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B3%84-%ED%98%91%EC%97%85-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%84%9C-%EC%9D%BD%EC%96%B4%EB%B3%B4%EA%B8%B0)
+> 2. [각 저장소(컴포넌트) 별 협업 관련 문서(라이선스 파일 포함) 읽어보기](https://github.com/lablup/contribution-academy-2021/wiki/Course-2:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%B3%B8-%EC%BD%94%EB%94%A9-%EA%B0%80%EC%9D%B4%EB%93%9C-%EC%88%99%EC%A7%80%ED%95%98%EA%B8%B0#2-%EA%B0%81-%EC%A0%80%EC%9E%A5%EC%86%8C%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B3%84-%ED%98%91%EC%97%85-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%84%9C-%EC%9D%BD%EC%96%B4%EB%B3%B4%EA%B8%B0)
+> 3. [각 저장소 별 Branch 관리 살펴보기](https://github.com/lablup/contribution-academy-2021/wiki/Course-2:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%B3%B8-%EC%BD%94%EB%94%A9-%EA%B0%80%EC%9D%B4%EB%93%9C-%EC%88%99%EC%A7%80%ED%95%98%EA%B8%B0#3-%EA%B0%81-%EC%A0%80%EC%9E%A5%EC%86%8C-%EB%B3%84-branch-%EA%B4%80%EB%A6%AC-%EC%82%B4%ED%8E%B4%EB%B3%B4%EA%B8%B0)
+> 4. [퀴즈 제출](https://github.com/lablup/contribution-academy-2021/wiki/Course-2:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%B3%B8-%EC%BD%94%EB%94%A9-%EA%B0%80%EC%9D%B4%EB%93%9C-%EC%88%99%EC%A7%80%ED%95%98%EA%B8%B0#4-%ED%80%B4%EC%A6%88-%EC%A0%9C%EC%B6%9C)
 
 
 #### 1. CONTRIBUTING 문서 읽어보기
