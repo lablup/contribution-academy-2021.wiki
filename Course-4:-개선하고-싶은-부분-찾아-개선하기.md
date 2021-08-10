@@ -34,7 +34,7 @@
 1) "Issues" 탭에서 관심이 있는 이슈를 선택합니다.  
   <img src="https://user-images.githubusercontent.com/28584164/128823194-39d02746-2dec-4d67-be12-12edeefe6b21.png" width=700><br/>
 
-2) 이슈 오른쪽 상단에 있는 `Assignees` 탭에 자기 자신 할당하기 (🚨 각자 맡은 이슈가 겹치지 않도록 하기 위함이니 꼭! 할당해주세요)
+2) 이슈 오른쪽 상단에 있는 `Assignees` 탭에 자기 자신 할당하기 (🚨 각자 맡은 이슈가 겹치지 않도록 하기 위함이니 꼭! 할당해주세요)  
 ![image](https://user-images.githubusercontent.com/28584164/128828097-c0722058-37f5-4549-9ce4-b082286742c0.png)  
 
 3) [Challengers:2주차](https://github.com/lablup/contribution-academy-2021/wiki/Challengers:2%EC%A3%BC%EC%B0%A8) 내용을 참고하여 `main` 브랜치에 PR 올리기  
