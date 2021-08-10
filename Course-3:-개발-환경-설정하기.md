@@ -7,7 +7,7 @@ Backend.AI 개발환경 구축은 많은 부분이 자동화되어 있지만, �
 > 1. [개발환경 설치](https://github.com/lablup/contribution-academy-2021/wiki/Course-3:-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#1-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%A4%EC%B9%98)  
 > 2. [결과 확인](https://github.com/lablup/contribution-academy-2021/wiki/Course-3:-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#2-%EA%B2%B0%EA%B3%BC-%ED%99%95%EC%9D%B8)  
 > 3. [소스 실행해보기](https://github.com/lablup/contribution-academy-2021/wiki/Course-3:-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#3-%EC%86%8C%EC%8A%A4-%EC%8B%A4%ED%96%89%ED%95%B4%EB%B3%B4%EA%B8%B0)  
-> 4. [결과 화면 제출](https://github.com/lablup/contribution-academy-2021/wiki/Course-3:-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#4-%EA%B2%B0%EA%B3%BC-%ED%99%94%EB%A9%B4-%EC%B6%9C%EB%A0%A5)
+> 4. [결과 화면 제출](https://github.com/lablup/contribution-academy-2021/wiki/Course-3:-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#4-%EA%B2%B0%EA%B3%BC-%ED%99%94%EB%A9%B4-%EC%A0%9C%EC%B6%9C)
 
 #### 1. 개발환경 설치
 > 🎯 Hint: [백엔드닷에이아이(Backend.AI)로 시작해 보는 AI 오픈소스 소개 및 실습 - 02](https://www.youtube.com/watch?v=jT3SPhF07FU&list=PLYkiFpaI5DIJNwFbUCvtwlDg3R1Q9A2D4&index=7) 를 참고하여 설치를 해봅시다.  
