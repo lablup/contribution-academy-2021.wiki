@@ -6,10 +6,10 @@
 ### 내용 
 
 > **목차**  
-> 1. [기여 분야 선택하기]()  
-> 2. [이슈 선택 및 해결하기]()  
-> 3. [새로운 이슈 등록하기]()  
-> 4. [자신이 기여한 내용을 멘토에게 제출하기]()  
+> 1. [기여 분야 선택하기](https://github.com/lablup/contribution-academy-2021/wiki/Course-4:-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%9D%80-%EB%B6%80%EB%B6%84-%EC%B0%BE%EC%95%84-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0#1-%EA%B8%B0%EC%97%AC-%EB%B6%84%EC%95%BC-%EC%84%A0%ED%83%9D%ED%95%98%EA%B8%B0)  
+> 2. [이슈 선택 및 해결하기](https://github.com/lablup/contribution-academy-2021/wiki/Course-4:-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%9D%80-%EB%B6%80%EB%B6%84-%EC%B0%BE%EC%95%84-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0#2-%EC%9D%B4%EC%8A%88-%EC%84%A0%ED%83%9D%ED%95%98%EA%B8%B0-%EB%B0%8F-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)  
+> 3. [새로운 이슈 등록하기](https://github.com/lablup/contribution-academy-2021/wiki/Course-4:-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%9D%80-%EB%B6%80%EB%B6%84-%EC%B0%BE%EC%95%84-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0#3-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%9D%B4%EC%8A%88-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)  
+> 4. [자신이 기여한 내용을 멘토에게 제출하기](https://github.com/lablup/contribution-academy-2021/wiki/Course-4:-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%9D%80-%EB%B6%80%EB%B6%84-%EC%B0%BE%EC%95%84-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0#4-%EC%9E%90%EC%8B%A0%EC%9D%B4-%EA%B8%B0%EC%97%AC%ED%95%9C-%EB%82%B4%EC%9A%A9%EC%9D%84-%EB%A9%98%ED%86%A0%EC%97%90%EA%B2%8C-%EC%A0%9C%EC%B6%9C%ED%95%98%EA%B8%B0)  
 
 #### 1. 기여 분야 선택하기
 다음 링크를 참고하여 기여하고 싶은 분야를 선택해보세요.
