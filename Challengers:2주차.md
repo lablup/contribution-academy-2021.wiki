@@ -101,7 +101,7 @@
 
   * 앞에서 복사한 저장소의 수정 사항은 그냥 바로 `main`에 반영하고 (선택지중 위를 선택해서), 어느정도 변경을 많이 한 다음에 한 번에 PR을 보낼 수가 있습니다.
   * `Commit directly to the main branch` 선택지를 선택하면 자신이 복사한 저장소에 바로 저장이 됩니다.
-  * 그 후, 위의 **[9. Pull requests](https://github.com/lablup/contribution-academy-2021/wiki/2%EC%A3%BC%EC%B0%A8#9-pull-requests-%ED%83%AD%EC%9D%84-%EB%88%8C%EB%9F%AC%EB%B4%85%EC%8B%9C%EB%8B%A4)** 탭을 눌러 한 번에 제출하기 차례에서 한 내용을 하시면 제출됩니다.
+  * 그 후, 위의 **[9. Pull requests](https://github.com/lablup/contribution-academy-2021/wiki/Challengers:2%EC%A3%BC%EC%B0%A8#9-pull-requests-%ED%83%AD%EC%9D%84-%EB%88%8C%EB%9F%AC%EB%B4%85%EC%8B%9C%EB%8B%A4)** 탭을 눌러 한 번에 제출하기 차례에서 한 내용을 하시면 제출됩니다.
 
 
 > 궁금한 분을 위해:
