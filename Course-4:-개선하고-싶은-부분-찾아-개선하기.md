@@ -31,7 +31,7 @@
   webui 관련 이슈일 경우 → [backend.ai-webui](https://github.com/lablup/backend.ai-webui/issues)  
 
 
-1) "Issues" 탭에서 관심이 있는 이슈를 선택합니다.  
+1) `Issues` 탭에서 관심이 있는 이슈를 선택합니다.  
   <img src="https://user-images.githubusercontent.com/28584164/128823194-39d02746-2dec-4d67-be12-12edeefe6b21.png" width=700><br/>
 
 2) 이슈 오른쪽 상단에 있는 `Assignees` 탭에 자기 자신 할당하기 (🚨 각자 맡은 이슈가 겹치지 않도록 하기 위함이니 꼭! 할당해주세요)  
