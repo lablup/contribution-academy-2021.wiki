@@ -111,8 +111,7 @@
 
   * 빨간색 사각형을 그린 부분이 중요한데, 오른쪽에서 왼쪽로 보낸다는 뜻입니다.
   * 이제 `Create pull request` 버튼을 눌러봅시다.
-  * 그럼 아까와 똑같은 화면이 나옵니다. 아까와 똑같이 해 봅니다.
-  * 이제 리뷰어를 지정할 수 있으니, Sujin-Kim1를 지정하시면 됩니다.
+  * Reviewers, Labels는 아무 것도 안뜰테니 비워두시면 되고, 나머지는 아까와 똑같이 해 봅시다.
 
 <p align="center"><img src="https://user-images.githubusercontent.com/28584164/128691824-26af3ddc-5ef1-4332-b916-c04c044d4b1a.png" width=700></p>
 
