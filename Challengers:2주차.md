@@ -16,6 +16,7 @@
 > 8. [Pull request를 제출해 봅시다.](https://github.com/lablup/contribution-academy-2021/wiki/Challengers:2%EC%A3%BC%EC%B0%A8#8-pull-request%EB%A5%BC-%EC%A0%9C%EC%B6%9C%ED%95%B4-%EB%B4%85%EC%8B%9C%EB%8B%A4)  
 > 9. [Pull requests 탭을 눌러봅시다.](https://github.com/lablup/contribution-academy-2021/wiki/Challengers:2%EC%A3%BC%EC%B0%A8#9-pull-requests-%ED%83%AD%EC%9D%84-%EB%88%8C%EB%9F%AC%EB%B4%85%EC%8B%9C%EB%8B%A4)  
 > 10. [이제 익숙해 지셨다면 바로 PR을 보내봅시다.](https://github.com/lablup/contribution-academy-2021/wiki/Challengers:2%EC%A3%BC%EC%B0%A8#10-%EC%9D%B4%EC%A0%9C-%EC%9D%B5%EC%88%99%ED%95%B4-%EC%A7%80%EC%85%A8%EB%8B%A4%EB%A9%B4-%EB%B0%94%EB%A1%9C-pr%EC%9D%84-%EB%B3%B4%EB%82%B4%EB%B4%85%EC%8B%9C%EB%8B%A4)  
+> 11. [🚨 `lablup/backend.ai` 를 fork 하신 분들을 위한 안내사항]()
 
 #### 1. 우선 github에서 자신의 github 아이디로 로그인합니다.
 
@@ -125,6 +126,17 @@
   * 앞에서 복사한 저장소의 수정 사항은 그냥 바로 `main`에 반영하고 (선택지중 위를 선택해서), 어느정도 변경을 많이 한 다음에 한 번에 PR을 보낼 수가 있습니다.
   * `Commit directly to the main branch` 선택지를 선택하면 자신이 복사한 저장소에 바로 저장이 됩니다.
   * 그 후, 위의 **[9. Pull requests](https://github.com/lablup/contribution-academy-2021/wiki/Challengers:2%EC%A3%BC%EC%B0%A8#9-pull-requests-%ED%83%AD%EC%9D%84-%EB%88%8C%EB%9F%AC%EB%B4%85%EC%8B%9C%EB%8B%A4)** 탭을 눌러 한 번에 제출하기 차례에서 한 내용을 하시면 제출됩니다.
+
+#### 11. 🚨 `lablup/backend.ai` 를 fork 하신 분들을 위한 안내사항
+  * `Sujin-Kim1/lablup` 이 아닌 `lablup/backend.ai` 를 fork 하신 분은 **기존 `lablup/backend.ai` 를 지우지 않는 이상** `Sujin-Kim1/lablup` 를 fork 하실 수 없습니다.  
+  * 아래 사진 처럼 이미 fork를 했다는 안내가 보일 경우, fork된 `lablup/backend.ai` 를 제거해주셔야 합니다.
+  <p align="center"><img src="https://user-images.githubusercontent.com/28584164/129175429-e636fbb3-0ac3-41e9-a8ad-387db53e39a0.png" width=700></p>  
+
+  * repository를 지우기 위해서는 `Setting` 탭에서 가장 하단에 있는 `Delete this repository` 버튼을 눌러 제거해주시면 됩니다.
+  <p align="center"><img src="https://user-images.githubusercontent.com/28584164/129176168-c8d9f5d9-63e8-4e67-b1c1-6ebcda014ea1.png" width=700>  
+  <p align="center"><img src="https://user-images.githubusercontent.com/28584164/129176540-64865dd1-17b2-4c14-95db-4fde36f17331.png" width=700></p>  
+
+  * meta 저장소에 번역 PR이 단기간에 급속도로 생성됨으로 인한 어뷰징을 막기 위함이므로 불편하시더라도 꼭 협조 부탁드립니다. 🙏
 
 
 > 궁금한 분을 위해:
