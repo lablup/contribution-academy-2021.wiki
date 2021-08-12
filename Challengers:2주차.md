@@ -16,7 +16,7 @@
 > 8. [Pull request를 제출해 봅시다.](https://github.com/lablup/contribution-academy-2021/wiki/Challengers:2%EC%A3%BC%EC%B0%A8#8-pull-request%EB%A5%BC-%EC%A0%9C%EC%B6%9C%ED%95%B4-%EB%B4%85%EC%8B%9C%EB%8B%A4)  
 > 9. [Pull requests 탭을 눌러봅시다.](https://github.com/lablup/contribution-academy-2021/wiki/Challengers:2%EC%A3%BC%EC%B0%A8#9-pull-requests-%ED%83%AD%EC%9D%84-%EB%88%8C%EB%9F%AC%EB%B4%85%EC%8B%9C%EB%8B%A4)  
 > 10. [이제 익숙해 지셨다면 바로 PR을 보내봅시다.](https://github.com/lablup/contribution-academy-2021/wiki/Challengers:2%EC%A3%BC%EC%B0%A8#10-%EC%9D%B4%EC%A0%9C-%EC%9D%B5%EC%88%99%ED%95%B4-%EC%A7%80%EC%85%A8%EB%8B%A4%EB%A9%B4-%EB%B0%94%EB%A1%9C-pr%EC%9D%84-%EB%B3%B4%EB%82%B4%EB%B4%85%EC%8B%9C%EB%8B%A4)  
-> 11. [🚨 `lablup/backend.ai` 를 fork 하신 분들을 위한 안내사항]()
+> 11. [🚨 `lablup/backend.ai` 를 fork 하신 분들을 위한 안내사항](https://github.com/lablup/contribution-academy-2021/wiki/Challengers:2%EC%A3%BC%EC%B0%A8#11--lablupbackendai-%EB%A5%BC-fork-%ED%95%98%EC%8B%A0-%EB%B6%84%EB%93%A4%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%95%88%EB%82%B4%EC%82%AC%ED%95%AD)
 
 #### 1. 우선 github에서 자신의 github 아이디로 로그인합니다.
 
