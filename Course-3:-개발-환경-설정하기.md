@@ -38,7 +38,7 @@ Backend.AI 개발환경 구축은 많은 부분이 자동화되어 있지만, �
 #### 3. 소스 실행해보기
 Backend.AI 코드를 성공적으로 설치하셨다면, 다음 코드를 실행해보세요!  
 1. `backend.ai run -c 'print("hello world!")' python`  
-2. `backend.ai run`으로 fashion mnist 실행  
+2. `backend.ai run`으로 fashion mnist 실행    
   - single_mnist.py
 ```
 import os
@@ -89,12 +89,14 @@ def build_and_compile_cnn_model():
 
   
 > 🎯 Hint: [백엔드닷에이아이(Backend.AI)로 시작해 보는 AI 오픈소스 소개 및 실습 - 03](https://www.youtube.com/watch?v=fgCLzLpaoQ4&list=PLYkiFpaI5DIJNwFbUCvtwlDg3R1Q9A2D4&index=7),  
->  [백엔드닷에이아이(Backend.AI)로 시작해 보는 AI 오픈소스 소개 및 실습 - 04](https://www.youtube.com/watch?v=steEbO0SG5E&list=PLYkiFpaI5DIJNwFbUCvtwlDg3R1Q9A2D4&index=8) 참고
+>  [백엔드닷에이아이(Backend.AI)로 시작해 보는 AI 오픈소스 소개 및 실습 - 04](https://www.youtube.com/watch?v=steEbO0SG5E&list=PLYkiFpaI5DIJNwFbUCvtwlDg3R1Q9A2D4&index=8) 참고  
+
+> 🎯 Hint: 위의 코드는 참고용일 뿐이니, 간단한 fashion mnist 실습을 완료하셨다면 결과를 공유해주세요. pytorch를 사용해도 됩니다.     
 
 #### 4. 결과 화면 제출
-1. `backend.ai run -c 'print("hello world!")' python` 출력 결과  
-![image](https://user-images.githubusercontent.com/28584164/128815369-dc3a3392-3d15-46e6-8435-8ba80c62513a.png)
-2. `backend.ai run`으로 fashion mnist 실행
+1. `backend.ai run -c 'print("hello world!")' python` 출력 결과   
+![image](https://user-images.githubusercontent.com/28584164/128815369-dc3a3392-3d15-46e6-8435-8ba80c62513a.png)  
+2. `backend.ai run`으로 fashion mnist 실행  
 ![image](https://user-images.githubusercontent.com/28584164/128815126-51efd90f-e6a7-4b47-a0b6-e25867eed7c0.png)
 
 
