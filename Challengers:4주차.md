@@ -4,9 +4,9 @@
 
 ### 내용:
 > **목차** <br/>
-> 1. 코스 3 완료하기
-> 2. 코스 4 수행하기
-> 3. 기술 세션 참관하기
+> 1. [코스 3 완료하기](https://github.com/lablup/contribution-academy-2021/wiki/Challengers:4%EC%A3%BC%EC%B0%A8#1-%EC%BD%94%EC%8A%A4-3-%EC%99%84%EB%A3%8C%ED%95%98%EA%B8%B0)
+> 2. [코스 4 수행하기](https://github.com/lablup/contribution-academy-2021/wiki/Challengers:4%EC%A3%BC%EC%B0%A8#2-%EC%BD%94%EC%8A%A4-4--%EC%88%98%ED%96%89%ED%95%98%EA%B8%B0)
+> 3. [기술 세션 참관하기](https://github.com/lablup/contribution-academy-2021/wiki/Challengers:4%EC%A3%BC%EC%B0%A8#3-%EA%B8%B0%EC%88%A0-%EC%84%B8%EC%85%98-%EC%B0%B8%EA%B4%80%ED%95%98%EA%B8%B0)
 
 
 #### 1. 코스 3 완료하기
