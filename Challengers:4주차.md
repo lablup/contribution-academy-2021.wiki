@@ -10,7 +10,7 @@
 
 
 #### 1. 코스 3 완료하기
-> 🎯 NOTE: 3주차 미션 중 하나인 [코스 3](https://github.com/lablup/contribution-academy-2021/wiki/Course-3:-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)을 완료하지 못한 분들만 진행해주세요. 완료 하신 분들은 이 단계를 스킵해주세요.
+> 🎯 NOTE: 3주차 미션 중 하나인 [코스 3](https://github.com/lablup/contribution-academy-2021/wiki/Course-3:-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)을 완료하지 못한 분들만 진행해주세요. 완료 하신 분들은 이 단계를 스킵해주세요.   
 > 완료했는지 self-check 하는 방법: 
 > 
 > - [ ] Backend.AI 환경 설정 후 [여기 링크](https://github.com/lablup/contribution-academy-2021/discussions/52)에 나와있는 대로 4개의 python process를 실행할 때 오류가 나지 않는다.
