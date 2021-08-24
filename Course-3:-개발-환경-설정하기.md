@@ -58,6 +58,9 @@ print(f"Accuracy: {eval_acc}")
 ```
 - mnist.py
 ```
+import tensorflow as tf
+import numpy as np
+
 def mnist_dataset(batch_size):
     (x_train, y_train), (x_test, y_test) = tf.keras.datasets.fashion_mnist.load_data()
     # The `x` arrays are in unit8 and have values in the range [0, 255].
