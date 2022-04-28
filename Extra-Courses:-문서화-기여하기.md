@@ -31,9 +31,9 @@
     - 기본 언어인 영어에 대응하는 한국어 메시지를 위의 톤 앤 매너에 맞게 수정하기
     - (중요) 기술 용어의 통일*
     - 독자 수준(최소): 개발 지식이 전무한 연구자*
-    - 참고링크: `[backend.ai-webui/resources/i18n/ko.json](https://github.com/lablup/backend.ai-webui/blob/main/resources/i18n/ko.json)`
+    - 참고링크: [`backend.ai-webui/resources/i18n/ko.json`](https://github.com/lablup/backend.ai-webui/blob/main/resources/i18n/ko.json)
 2. WebUI User Guide Documentation 메시지 수정 (국문만)
     - 기본 언어인 영어에 대응하는 사용자 가이드를 위의 톤 앤 매너에 맞게 수정하기
     - (중요) 기술 용어의 통일*
     - 독자 수준(최소): 주니어 개발자, 또는 개발지식이 약간 있는 연구자
-    - 참고링크: `[backend.ai-docs-webui](https://github.com/lablup/backend.ai-docs-webui)`
+    - 참고링크: [`backend.ai-docs-webui`](https://github.com/lablup/backend.ai-docs-webui)
